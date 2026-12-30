@@ -2,8 +2,9 @@
   "title": "Score to Code",
   "primary_source": "MusicXML",
   "primary_path": "score-to-code.musicxml",
+  "lowered_core_path": "score-to-code.tos",
   "canonical_score_path": "score-to-code-canonical.musicxml",
-  "canonical_toscript_path": "score-to-code.tos",
+  "roundtrip_core_path": "score-to-code-roundtrip.tos",
   "canonical_toscript_plus_path": "score-to-code-roundtrip.tom",
   "semantic_path": [
     "MusicXML",
@@ -12,15 +13,16 @@
     "TOScript Core"
   ],
   "presentation_path": [
-    "MusicXML",
-    "MuseScore sheet",
-    "MuseScore audio"
+    "score-to-code.musicxml",
+    "score-to-code.pdf",
+    "score-to-code.mp3"
   ],
   "verified": {
     "source_to_core": true,
     "core_to_musicxml": true,
     "musicxml_to_core": true,
-    "canonical_round_trip_byte_identical": true
+    "canonical_round_trip_byte_identical": true,
+    "runtime_output_preserved": true
   },
   "external_only": [
     "audio-to-score transcription"

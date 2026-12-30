@@ -1,9 +1,10 @@
 {
   "title": "TOScript+ to Score",
   "primary_source": "TOScript+",
-  "primary_path": "toscript-plus-to-score.musicxml",
+  "primary_path": "toscript-plus-to-score.tom",
+  "lowered_core_path": "toscript-plus-to-score.tos",
   "canonical_score_path": "toscript-plus-to-score.musicxml",
-  "canonical_toscript_path": "toscript-plus-to-score.tos",
+  "roundtrip_core_path": "toscript-plus-to-score-roundtrip.tos",
   "canonical_toscript_plus_path": "toscript-plus-to-score-roundtrip.tom",
   "semantic_path": [
     "TOScript+",
@@ -12,15 +13,16 @@
     "TOScript Core"
   ],
   "presentation_path": [
-    "MusicXML",
-    "MuseScore sheet",
-    "MuseScore audio"
+    "toscript-plus-to-score.musicxml",
+    "toscript-plus-to-score.pdf",
+    "toscript-plus-to-score.mp3"
   ],
   "verified": {
     "source_to_core": true,
     "core_to_musicxml": true,
     "musicxml_to_core": true,
-    "canonical_round_trip_byte_identical": true
+    "canonical_round_trip_byte_identical": true,
+    "runtime_output_preserved": true
   },
   "external_only": [
     "audio-to-score transcription"

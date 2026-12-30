@@ -1,2 +1,2 @@
-print "Hi!\n"
+print "Hello, World!\n"
 end
